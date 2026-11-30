@@ -1,0 +1,21 @@
+#START
+touch logp2p.txt
+python ohh.py
+node sender.js
+node serverimit.js
+node relay.js
+#END
+
+| The information here will be updated as needed. |
+
+relay.js - signal bridge on port 8767.
+
+serverimit.js - launches the console receiver. Performing the server role.
+
+sender.js - listens to a file logp2p.txt and sends them to an open feast.
+
+ohh.py - WebSocket server on port 8765, ready to receive messages from the browser and write them
+to logp2p.txt
+
+The browser (frontend) is the client shell and the environment for the client's interaction with the product.
+(thread1-2.html).
